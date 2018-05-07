@@ -1,5 +1,3 @@
-<p align="center"><img width="50%" src="docs/GPSit.png" /></p>
-
 # Manual of GPSit v1.0
 
 https://github.com/seanchen607/GPSit
@@ -17,9 +15,6 @@ IMPORTANT: The GPSit method is implemented in Perl v5.16, please make sure the s
 ----------------------------------------
 
 # 1 Commands and arguments
-
-## Workflow
-<p align="center"><img width="90%" src="docs/Figure1_Workflow_170922.png" /></p>
 
 ## How to run GPSit
 
@@ -119,15 +114,6 @@ The command line can be as simple as:
 06_update_MSAs: [main output file] contains updated MSAs which integrated protein data of newly sequenced species (original), updated MSAs with ambiguous sites masked [for "supertree" methods, like Bayesian Concordance Analysis (BCA), implemented in BUCKy], as well as concatenated data sets after masking [for "supermatrix" methods, like maximum likelihood (ML) and Bayesian inference (BI), carried out by RAxML and PhyloBayes, respectively].
 
 Update_MSAs_info.csv: contains the detailed information of updated MSAs.
-
-## Updated MSAs
-<p align="center"><img width="90%" src="docs/Figure2_updated_MSAs_wsong171226.png" /></p>
-
-## Concatenated tree by "supermatrix" methods: ML and BI
-<p align="center"><img width="90%" src="docs/Figure3_RAxML_PhyloBayes_MPI_relax_wsong171226.png" /></p>
-
-## Concordant tree by "supertree" method: BCA
-<p align="center"><img width="50%" src="docs/Figure4_wsong171219.png" /></p>
 
 
 ----------------------------------------
